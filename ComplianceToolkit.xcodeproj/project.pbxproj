@@ -1,0 +1,516 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A10001000000000000000001 /* ComplianceToolkitApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10001000000000000000001 /* ComplianceToolkitApp.swift */; };
+		A10001000000000000000002 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10001000000000000000002 /* ContentView.swift */; };
+		A10001000000000000000003 /* CISBenchmark.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10001000000000000000003 /* CISBenchmark.swift */; };
+		A10001000000000000000004 /* ConfigurationProfile.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10001000000000000000004 /* ConfigurationProfile.swift */; };
+		A10001000000000000000005 /* PPPCProfile.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10001000000000000000005 /* PPPCProfile.swift */; };
+		A10001000000000000000006 /* ShellExecutor.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10001000000000000000006 /* ShellExecutor.swift */; };
+		A10001000000000000000007 /* CISBenchmarkDatabase.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10001000000000000000007 /* CISBenchmarkDatabase.swift */; };
+		A10001000000000000000008 /* CISScanner.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10001000000000000000008 /* CISScanner.swift */; };
+		A10001000000000000000009 /* AppProfiler.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10001000000000000000009 /* AppProfiler.swift */; };
+		A1000100000000000000000A /* DashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1000100000000000000000A /* DashboardView.swift */; };
+		A1000100000000000000000B /* ScannerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1000100000000000000000B /* ScannerView.swift */; };
+		A1000100000000000000000C /* ProfileBuilderView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1000100000000000000000C /* ProfileBuilderView.swift */; };
+		A1000100000000000000000D /* PPPCView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1000100000000000000000D /* PPPCView.swift */; };
+		A1000100000000000000000E /* SOFAModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10001000000000000000010 /* SOFAModels.swift */; };
+		A1000100000000000000000F /* SOFAService.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10001000000000000000011 /* SOFAService.swift */; };
+		A10001000000000000000010 /* SOFAView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10001000000000000000012 /* SOFAView.swift */; };
+		A10001000000000000000011 /* DialogModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10001000000000000000013 /* DialogModels.swift */; };
+		A10001000000000000000012 /* DialogDesignerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10001000000000000000014 /* DialogDesignerView.swift */; };
+		A10001000000000000000013 /* DialogPreviewViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10001000000000000000015 /* DialogPreviewViews.swift */; };
+		A10001000000000000000014 /* DialogCodeGenerator.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10001000000000000000016 /* DialogCodeGenerator.swift */; };
+		A10001000000000000000015 /* JamfModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10001000000000000000017 /* JamfModels.swift */; };
+		A10001000000000000000016 /* JamfService.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10001000000000000000018 /* JamfService.swift */; };
+		A10001000000000000000017 /* JamfFleetView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10001000000000000000019 /* JamfFleetView.swift */; };
+		A10001000000000000000018 /* JamfComputerDetail.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1000100000000000000001A /* JamfComputerDetail.swift */; };
+		A10001000000000000000019 /* ABMModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1000100000000000000001B /* ABMModels.swift */; };
+		A1000100000000000000001A /* ABMService.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1000100000000000000001C /* ABMService.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		B10001000000000000000001 /* ComplianceToolkitApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ComplianceToolkitApp.swift; sourceTree = "<group>"; };
+		B10001000000000000000002 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		B10001000000000000000003 /* CISBenchmark.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CISBenchmark.swift; sourceTree = "<group>"; };
+		B10001000000000000000004 /* ConfigurationProfile.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConfigurationProfile.swift; sourceTree = "<group>"; };
+		B10001000000000000000005 /* PPPCProfile.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PPPCProfile.swift; sourceTree = "<group>"; };
+		B10001000000000000000006 /* ShellExecutor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShellExecutor.swift; sourceTree = "<group>"; };
+		B10001000000000000000007 /* CISBenchmarkDatabase.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CISBenchmarkDatabase.swift; sourceTree = "<group>"; };
+		B10001000000000000000008 /* CISScanner.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CISScanner.swift; sourceTree = "<group>"; };
+		B10001000000000000000009 /* AppProfiler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppProfiler.swift; sourceTree = "<group>"; };
+		B1000100000000000000000A /* DashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardView.swift; sourceTree = "<group>"; };
+		B1000100000000000000000B /* ScannerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScannerView.swift; sourceTree = "<group>"; };
+		B1000100000000000000000C /* ProfileBuilderView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileBuilderView.swift; sourceTree = "<group>"; };
+		B1000100000000000000000D /* PPPCView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PPPCView.swift; sourceTree = "<group>"; };
+		B1000100000000000000000E /* ComplianceToolkit.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = ComplianceToolkit.entitlements; sourceTree = "<group>"; };
+		B1000100000000000000000F /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		B10001000000000000000010 /* SOFAModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SOFAModels.swift; sourceTree = "<group>"; };
+		B10001000000000000000011 /* SOFAService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SOFAService.swift; sourceTree = "<group>"; };
+		B10001000000000000000012 /* SOFAView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SOFAView.swift; sourceTree = "<group>"; };
+		B10001000000000000000013 /* DialogModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DialogModels.swift; sourceTree = "<group>"; };
+		B10001000000000000000014 /* DialogDesignerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DialogDesignerView.swift; sourceTree = "<group>"; };
+		B10001000000000000000015 /* DialogPreviewViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DialogPreviewViews.swift; sourceTree = "<group>"; };
+		B10001000000000000000016 /* DialogCodeGenerator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DialogCodeGenerator.swift; sourceTree = "<group>"; };
+		B10001000000000000000017 /* JamfModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JamfModels.swift; sourceTree = "<group>"; };
+		B10001000000000000000018 /* JamfService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JamfService.swift; sourceTree = "<group>"; };
+		B10001000000000000000019 /* JamfFleetView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JamfFleetView.swift; sourceTree = "<group>"; };
+		B1000100000000000000001A /* JamfComputerDetail.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JamfComputerDetail.swift; sourceTree = "<group>"; };
+		B1000100000000000000001B /* ABMModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ABMModels.swift; sourceTree = "<group>"; };
+		B1000100000000000000001C /* ABMService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ABMService.swift; sourceTree = "<group>"; };
+		E10001000000000000000001 /* ComplianceToolkit.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ComplianceToolkit.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		C10001000000000000000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		D10001000000000000000001 = {
+			isa = PBXGroup;
+			children = (
+				D10001000000000000000002 /*  */,
+				D10001000000000000000099 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		D10001000000000000000002 /*  */ = {
+			isa = PBXGroup;
+			children = (
+				B1000100000000000000000E /* ComplianceToolkit.entitlements */,
+				B1000100000000000000000F /* Info.plist */,
+				D10001000000000000000003 /* App */,
+				D10001000000000000000004 /* Models */,
+				D10001000000000000000005 /* Services */,
+				D10001000000000000000006 /* Views */,
+			);
+			name = "";
+			sourceTree = "<group>";
+		};
+		D10001000000000000000003 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				B10001000000000000000001 /* ComplianceToolkitApp.swift */,
+				B10001000000000000000002 /* ContentView.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		D10001000000000000000004 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				B10001000000000000000003 /* CISBenchmark.swift */,
+				B10001000000000000000004 /* ConfigurationProfile.swift */,
+				B10001000000000000000005 /* PPPCProfile.swift */,
+				B10001000000000000000010 /* SOFAModels.swift */,
+				B10001000000000000000013 /* DialogModels.swift */,
+				B10001000000000000000017 /* JamfModels.swift */,
+				B1000100000000000000001B /* ABMModels.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		D10001000000000000000005 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				B10001000000000000000006 /* ShellExecutor.swift */,
+				B10001000000000000000007 /* CISBenchmarkDatabase.swift */,
+				B10001000000000000000008 /* CISScanner.swift */,
+				B10001000000000000000009 /* AppProfiler.swift */,
+				B10001000000000000000011 /* SOFAService.swift */,
+				B10001000000000000000018 /* JamfService.swift */,
+				B1000100000000000000001C /* ABMService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		D10001000000000000000006 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				D10001000000000000000007 /* Dashboard */,
+				D10001000000000000000008 /* Scanner */,
+				D1000100000000000000000B /* SOFA */,
+				D1000100000000000000000D /* Jamf */,
+				D10001000000000000000009 /* ProfileBuilder */,
+				D1000100000000000000000A /* PPPC */,
+				D1000100000000000000000C /* DialogDesigner */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		D10001000000000000000007 /* Dashboard */ = {
+			isa = PBXGroup;
+			children = (
+				B1000100000000000000000A /* DashboardView.swift */,
+			);
+			path = Dashboard;
+			sourceTree = "<group>";
+		};
+		D10001000000000000000008 /* Scanner */ = {
+			isa = PBXGroup;
+			children = (
+				B1000100000000000000000B /* ScannerView.swift */,
+			);
+			path = Scanner;
+			sourceTree = "<group>";
+		};
+		D10001000000000000000009 /* ProfileBuilder */ = {
+			isa = PBXGroup;
+			children = (
+				B1000100000000000000000C /* ProfileBuilderView.swift */,
+			);
+			path = ProfileBuilder;
+			sourceTree = "<group>";
+		};
+		D1000100000000000000000A /* PPPC */ = {
+			isa = PBXGroup;
+			children = (
+				B1000100000000000000000D /* PPPCView.swift */,
+			);
+			path = PPPC;
+			sourceTree = "<group>";
+		};
+		D1000100000000000000000B /* SOFA */ = {
+			isa = PBXGroup;
+			children = (
+				B10001000000000000000012 /* SOFAView.swift */,
+			);
+			path = SOFA;
+			sourceTree = "<group>";
+		};
+		D1000100000000000000000C /* DialogDesigner */ = {
+			isa = PBXGroup;
+			children = (
+				B10001000000000000000014 /* DialogDesignerView.swift */,
+				B10001000000000000000015 /* DialogPreviewViews.swift */,
+				B10001000000000000000016 /* DialogCodeGenerator.swift */,
+			);
+			path = DialogDesigner;
+			sourceTree = "<group>";
+		};
+		D1000100000000000000000D /* Jamf */ = {
+			isa = PBXGroup;
+			children = (
+				B10001000000000000000019 /* JamfFleetView.swift */,
+				B1000100000000000000001A /* JamfComputerDetail.swift */,
+			);
+			path = Jamf;
+			sourceTree = "<group>";
+		};
+		D10001000000000000000099 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				E10001000000000000000001 /* ComplianceToolkit.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		F10001000000000000000001 /* ComplianceToolkit */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F10001000000000000000010 /* Build configuration list for PBXNativeTarget "ComplianceToolkit" */;
+			buildPhases = (
+				C10001000000000000000002 /* Sources */,
+				C10001000000000000000001 /* Frameworks */,
+				C10001000000000000000003 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ComplianceToolkit;
+			productName = ComplianceToolkit;
+			productReference = E10001000000000000000001 /* ComplianceToolkit.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		F10001000000000000000002 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1540;
+				LastUpgradeCheck = 1540;
+				TargetAttributes = {
+					F10001000000000000000001 = {
+						CreatedOnToolsVersion = 15.4;
+					};
+				};
+			};
+			buildConfigurationList = F10001000000000000000020 /* Build configuration list for PBXProject "ComplianceToolkit" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = D10001000000000000000001;
+			productRefGroup = D10001000000000000000099 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				F10001000000000000000001 /* ComplianceToolkit */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		C10001000000000000000003 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		C10001000000000000000002 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10001000000000000000001 /* ComplianceToolkitApp.swift in Sources */,
+				A10001000000000000000002 /* ContentView.swift in Sources */,
+				A10001000000000000000003 /* CISBenchmark.swift in Sources */,
+				A10001000000000000000004 /* ConfigurationProfile.swift in Sources */,
+				A10001000000000000000005 /* PPPCProfile.swift in Sources */,
+				A10001000000000000000006 /* ShellExecutor.swift in Sources */,
+				A10001000000000000000007 /* CISBenchmarkDatabase.swift in Sources */,
+				A10001000000000000000008 /* CISScanner.swift in Sources */,
+				A10001000000000000000009 /* AppProfiler.swift in Sources */,
+				A1000100000000000000000A /* DashboardView.swift in Sources */,
+				A1000100000000000000000B /* ScannerView.swift in Sources */,
+				A1000100000000000000000C /* ProfileBuilderView.swift in Sources */,
+				A1000100000000000000000D /* PPPCView.swift in Sources */,
+				A1000100000000000000000E /* SOFAModels.swift in Sources */,
+				A1000100000000000000000F /* SOFAService.swift in Sources */,
+				A10001000000000000000010 /* SOFAView.swift in Sources */,
+				A10001000000000000000011 /* DialogModels.swift in Sources */,
+				A10001000000000000000012 /* DialogDesignerView.swift in Sources */,
+				A10001000000000000000013 /* DialogPreviewViews.swift in Sources */,
+				A10001000000000000000014 /* DialogCodeGenerator.swift in Sources */,
+				A10001000000000000000015 /* JamfModels.swift in Sources */,
+				A10001000000000000000016 /* JamfService.swift in Sources */,
+				A10001000000000000000017 /* JamfFleetView.swift in Sources */,
+				A10001000000000000000018 /* JamfComputerDetail.swift in Sources */,
+				A10001000000000000000019 /* ABMModels.swift in Sources */,
+				A1000100000000000000001A /* ABMService.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		F10001000000000000000011 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = ComplianceToolkit.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = WAAKH7ULUB;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Info.plist;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "Copyright © 2025. All rights reserved.";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.compliancetoolkit.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		F10001000000000000000012 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = ComplianceToolkit.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = WAAKH7ULUB;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Info.plist;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "Copyright © 2025. All rights reserved.";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.compliancetoolkit.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		F10001000000000000000021 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		F10001000000000000000022 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		F10001000000000000000010 /* Build configuration list for PBXNativeTarget "ComplianceToolkit" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F10001000000000000000011 /* Debug */,
+				F10001000000000000000012 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F10001000000000000000020 /* Build configuration list for PBXProject "ComplianceToolkit" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F10001000000000000000021 /* Debug */,
+				F10001000000000000000022 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = F10001000000000000000002 /* Project object */;
+}
